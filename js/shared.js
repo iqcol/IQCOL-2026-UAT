@@ -17,17 +17,17 @@
             <div class="footer-col">
                 <h4>IQCOL: International Quantum Computing Olympiad</h4>
                 <div class="footer-icons">
-                    <a href="https://2026.iqcol.org/iqcol" target="_blank" rel="noopener"><i data-lucide="globe"></i></a>
-                    <a href="https://ee.linkedin.com/company/iqcol-org" target="_blank" rel="noopener"><i data-lucide="linkedin"></i></a>
-                    <a href="https://www.instagram.com/iqcol_org/" target="_blank" rel="noopener"><i data-lucide="instagram"></i></a>
+                    <a href="https://2026.iqcol.org/" target="_blank" rel="noopener" aria-label="Website"><i data-lucide="globe"></i></a>
+                    <a href="https://www.linkedin.com/company/iqcol-org" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="https://www.instagram.com/iqcol_org/" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
                 </div>
             </div>
             <div class="footer-col">
                 <h4>KBI: Königsberger Bridges Institute</h4>
                 <div class="footer-icons">
-                    <a href="https://www.kb.institute/" target="_blank" rel="noopener"><i data-lucide="globe"></i></a>
-                    <a href="https://www.linkedin.com/company/kbi-eu/" target="_blank" rel="noopener"><i data-lucide="linkedin"></i></a>
-                    <a href="https://www.instagram.com/kbi.eu/" target="_blank" rel="noopener"><i data-lucide="instagram"></i></a>
+                    <a href="https://www.kb.institute/" target="_blank" rel="noopener" aria-label="Website"><i data-lucide="globe"></i></a>
+                    <a href="https://www.linkedin.com/company/kbi-eu/" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="https://www.instagram.com/kbi.eu/" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
                 </div>
             </div>
         </div>

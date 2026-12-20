@@ -7,7 +7,7 @@
     const navHTML = `
     <nav id="main-nav">
         <a href="index.html" class="nav-logo">
-            <img src="https://cdn.kb.institute/eto-2026/IQCOL/Logo/Square_Dark_Background_2026_500.png" alt="IQCOL Logo">
+            <img src="https://cdn.kb.institute/eto-2026/IQCOL/Logo/Square_Dark_Background_2026_500.png" alt="International Quantum Computing Olympiad (IQCOL) logo">
             <span class="nav-logo-text">IQCOL 2026</span>
         </a>
         <ul class="nav-links">
@@ -40,7 +40,7 @@
             </li>
         </ul>
         <div class="nav-register">
-            <a href="registration.html">Register Now</a>
+            <a href="registration.html">Registration Closed</a>
         </div>
         <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
             <span></span><span></span><span></span>
@@ -71,7 +71,7 @@
             <li><a href="contact.html">Contact</a></li>
         </ul>
         <div class="nav-mobile-register">
-            <a href="registration.html">Register Now</a>
+            <a href="registration.html">Registration Closed</a>
         </div>
     </div>`;
 
